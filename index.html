@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="refreshbrain.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+<main>
+ <header>
+    <div class="logo">
+        <a class="site-logo" href="#home">
+            <span class="site-logo__mark" aria-hidden="true">
+                <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M9.4 27.6a10.6 10.6 0 0 1 21.2 0"/>
+                    <path d="M6.8 27.6h26.4"/>
+                    <path d="M20 17v-3.4"/>
+                    <circle cx="20" cy="11.1" r="1.9"/>
+                    <path d="M12.4 31.4h15.2"/>
+                </svg>
+            </span>
+            <span class="site-logo__type">
+                <span class="site-logo__name">Atelier Culinaire</span>
+                <span class="site-logo__sub">Culinary school</span>
+            </span>
+        </a>
+    </div>
+    <button class="nav-toggle" type="button" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Open menu">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+    </button>
+    <nav id="primaryNav" aria-label="Main">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#chefs">Chefs</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#partners">Partners</a></li>
+            <li><button class="log" type="button" data-auth-open="signup">Sign In</button></li>
+            <li><button class="log" type="button" data-auth-open="login">Log In</button></li>
+        </ul>
+    </nav>
+ </header>
+
+<section id="home">
+ <div class="hero">
+    <div class="well">
+    <h1>Where classical culinary heritage meets your own hands</h1>
+<p>Founded to preserve the exacting standards of classical European gastronomy through uncompromising, 100% hands-on atelier mentorship.</p>
+<div class="but">
+    <a class="curs" href="#courses">Browse courses</a>
+    <a class="cur" href="#chefs">Meet the chefs</a>
+</div>
+</div>
+ 
+<div class="image">
+    <img src="" alt="">
+    </div>
+
+ </div>
+</section>
+
+<!-- courses -->
+ <section class="cover" id="courses">
+
+<section class="panel" aria-label="Search and filter masterclasses">
+<div class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.2 4.2"/></svg>
+<input id="search" type="search" placeholder="Search by culinary technique, dish (e.g. Scallops, Brioche, Demi-Glace), or chef..." aria-label="Search masterclasses"></div>
+<div class="filters">
+<div class="group"><span class="label">Cuisine:</span><div class="chips" id="cuisine">
+<button class="chip active" type="button" aria-pressed="true">All</button><button class="chip" type="button" aria-pressed="false">French Classical</button><button class="chip" type="button" aria-pressed="false">Artisanal Italian</button><button class="chip" type="button" aria-pressed="false">French Boulangerie &amp; Pastry</button><button class="chip" type="button" aria-pressed="false">Fundamental Technique</button></div></div>
+<label class="group select-group"><span class="label">Skill Level:</span><select id="skill"><option>All</option><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select></label>
+<label class="group select-group"><span class="label">Format:</span><select id="format"><option>All</option><option>Masterclass</option><option>Workshop</option><option>Intensive</option></select></label>
+</div><p class="feedback" id="feedback" aria-live="polite"></p>
+</section>
+
+ <div class="com">
+    <h1 class="courses-title">Masterclasses</h1>
+    <div class="con">
+    <div class="wrapper" data-course="French Classical Sauces" data-workstation="Atelier 02 — Copper Range">
+    <div class="imagg">
+     <img src="course-french-sauces.jpg" alt="Sliced beef fillet napped with a glossy classical French reduction sauce (Alena Dudaieva on Unsplash)" height="auto" width="100%"></div>
+     <div class="tett">
+        <div class="tee">
+         <p>4 Hours . </p>
+        <p>Beginners. </p>
+        <p>Evening Class</p>
+    </div>
+        <h1>French Classical Sauces</h1>
+        <p>Five mother sauces built from stock, then finished to order.</p>
+<article class="booking-card">
+<div class="date-box">
+<div class="date-line"><i class="fa-regular fa-calendar"></i><span>Monday, Nov 16, 2026</span></div>
+<div class="date-line time"><i class="fa-regular fa-clock"></i><span>6:00 PM – 9:00 PM</span></div>
+</div>
+<div class="rule"></div>
+<div class="instructor"><span class="label">Instructor:</span><span class="instructor-name"><i class="fa-regular fa-user"></i>Chef Lorem ipsum dolor sit.</span></div>
+<div class="rule second"></div>
+<div class="bottom"><div class="price-block"><span class="price-label">Tuition / Station</span><span class="price">$185</span></div>
+<div class="actions"><button class="syllabus" type="button">Syllabus</button><button class="book" type="button">BOOK SEAT</button></div></div>
+</article>
+
+     </div>   
+    </div>
+   
+        <div class="wrapper" data-course="Artisan Pastry &amp; Lamination" data-workstation="Atelier 01 — Marble Bench">
+            <div class="imagg">
+     <img src="course-pastry-lamination.jpg" alt="Golden croissants shaped from hand-laminated dough (Geraud pfeiffer on Pexels)" height="auto" width="100%"></div>
+     <div class="tett">
+        <div class="tee">
+        <p>5 Hours . </p>
+        <p>Master Class. </p>
+        <p>Evening Class</p>
+    </div>
+        <h1>Artisan Pastry</h1>
+        <p>Hand-laminated doughs: croissant, brioche and pâte feuilletée.</p>
+<article class="booking-card">
+<div class="date-box">
+<div class="date-line"><i class="fa-regular fa-calendar"></i><span>Monday, Nov 16, 2026</span></div>
+<div class="date-line time"><i class="fa-regular fa-clock"></i><span>6:00 PM – 9:00 PM</span></div>
+</div>
+<div class="rule"></div>
+<div class="instructor"><span class="label">Instructor:</span><span class="instructor-name"><i class="fa-regular fa-user"></i>Chef Lorem ipsum dolor sit.</span></div>
+<div class="rule second"></div>
+<div class="bottom"><div class="price-block"><span class="price-label">Tuition / Station</span><span class="price">$185</span></div>
+<div class="actions"><button class="syllabus" type="button">Syllabus</button><button class="book" type="button">BOOK SEAT</button></div></div>
+</article>
+
+     </div>   
+    </div>
+
+        <div class="wrapper" data-course="Knife Craft &amp; Butchery" data-workstation="Atelier 03 — Butchery Bay">
+        <div class="imagg">
+     <img src="course-knife-butchery.jpg" alt="Hands chopping fresh coriander with a chef's knife on a light wooden board (Alyson McPhee on Unsplash)" height="auto" width="100%"></div>
+     <div class="tett">
+        <div class="tee">
+        <p>3 Hours . </p>
+        <p>Intermediate. </p>
+        <p>Evening Class</p>
+    </div>
+        <h1>Knife Craft & Butchery</h1>
+        <p>Sharpening angles, primary cuts and boning a whole bird.</p>
+<article class="booking-card">
+<div class="date-box">
+<div class="date-line"><i class="fa-regular fa-calendar"></i><span>Monday, Nov 16, 2026</span></div>
+<div class="date-line time"><i class="fa-regular fa-clock"></i><span>6:00 PM – 9:00 PM</span></div>
+</div>
+<div class="rule"></div>
+<div class="instructor"><span class="label">Instructor:</span><span class="instructor-name"><i class="fa-regular fa-user"></i>Chef Lorem ipsum dolor sit.</span></div>
+<div class="rule second"></div>
+<div class="bottom"><div class="price-block"><span class="price-label">Tuition / Station</span><span class="price">$185</span></div>
+<div class="actions"><button class="syllabus" type="button">Syllabus</button><button class="book" type="button">BOOK SEAT</button></div></div>
+</article>
+    </div>
+</div> 
+ 
+    </div>
+  
+    <div class="con">
+    <div class="wrapper" data-course="Levain &amp; Sourdough" data-workstation="Atelier 01 — Marble Bench">
+        <div class="imagg">
+     <img src="course-levain.jpg" alt="Basket of flour-dusted sourdough batards with scored crusts (Magda Ehlers on Pexels)" height="auto" width="100%"></div>
+     <div class="tett">
+        <div class="tee">
+        <p>6 Hours . </p>
+        <p>Intermediate. </p>
+        <p>Morning Class</p>
+    </div>
+        <h1>Levain &amp; Sourdough</h1>
+        <p>Build a levain, shape batards and score a crust that opens in the oven.</p>
+<article class="booking-card">
+<div class="date-box">
+<div class="date-line"><i class="fa-regular fa-calendar"></i><span>Tuesday, Nov 17, 2026</span></div>
+<div class="date-line time"><i class="fa-regular fa-clock"></i><span>9:00 AM – 3:00 PM</span></div>
+</div>
+<div class="rule"></div>
+<div class="instructor"><span class="label">Instructor:</span><span class="instructor-name"><i class="fa-regular fa-user"></i>Chef Lorem ipsum dolor sit.</span></div>
+<div class="rule second"></div>
+<div class="bottom"><div class="price-block"><span class="price-label">Tuition / Station</span><span class="price">$185</span></div>
+<div class="actions"><button class="syllabus" type="button">Syllabus</button><button class="book" type="button">BOOK SEAT</button></div></div>
+</article>
+
+     </div>
+    </div>
+
+        <div class="wrapper" data-course="Handmade Pasta" data-workstation="Atelier 04 — Pasta Table">
+            <div class="imagg">
+     <img src="course-pasta.jpg" alt="Fresh tagliatelle nests dusted with flour beside a rolling pin (Katja Burger on Pexels)" height="auto" width="100%"></div>
+     <div class="tett">
+        <div class="tee">
+        <p>4 Hours . </p>
+        <p>Beginners. </p>
+        <p>Afternoon Class</p>
+    </div>
+        <h1>Handmade Pasta</h1>
+        <p>Egg dough rolled thin, cut to tagliatelle and finished in brown butter.</p>
+<article class="booking-card">
+<div class="date-box">
+<div class="date-line"><i class="fa-regular fa-calendar"></i><span>Wednesday, Nov 18, 2026</span></div>
+<div class="date-line time"><i class="fa-regular fa-clock"></i><span>2:00 PM – 6:00 PM</span></div>
+</div>
+<div class="rule"></div>
+<div class="instructor"><span class="label">Instructor:</span><span class="instructor-name"><i class="fa-regular fa-user"></i>Chef Lorem ipsum dolor sit.</span></div>
+<div class="rule second"></div>
+<div class="bottom"><div class="price-block"><span class="price-label">Tuition / Station</span><span class="price">$185</span></div>
+<div class="actions"><button class="syllabus" type="button">Syllabus</button><button class="book" type="button">BOOK SEAT</button></div></div>
+</article>
+
+     </div>
+    </div>
+
+        <div class="wrapper" data-course="Seafood Fabrication" data-workstation="Atelier 05 — Fish Bay">
+        <div class="imagg">
+     <img src="course-seafood.jpg" alt="Chef in whites filleting a whole fish on a blue fish board (Kampus Production on Pexels)" height="auto" width="100%"></div>
+     <div class="tett">
+        <div class="tee">
+        <p>3 Hours . </p>
+        <p>Advanced. </p>
+        <p>Evening Class</p>
+    </div>
+        <h1>Seafood Fabrication</h1>
+        <p>Scale, fillet and pin-bone round and flat fish, then open shellfish to order.</p>
+<article class="booking-card">
+<div class="date-box">
+<div class="date-line"><i class="fa-regular fa-calendar"></i><span>Thursday, Nov 19, 2026</span></div>
+<div class="date-line time"><i class="fa-regular fa-clock"></i><span>6:00 PM – 9:00 PM</span></div>
+</div>
+<div class="rule"></div>
+<div class="instructor"><span class="label">Instructor:</span><span class="instructor-name"><i class="fa-regular fa-user"></i>Chef Lorem ipsum dolor sit.</span></div>
+<div class="rule second"></div>
+<div class="bottom"><div class="price-block"><span class="price-label">Tuition / Station</span><span class="price">$185</span></div>
+<div class="actions"><button class="syllabus" type="button">Syllabus</button><button class="book" type="button">BOOK SEAT</button></div></div>
+</article>
+    </div>
+</div> 
+ 
+    </div>
+    </div>
+</div>
+ </section>
+
+ <div class="container" id="testimonials">
+ <div class="contain">
+    <!-- <div class="do"><img src="d3.jpg" alt=""></div> -->
+    <div class="line"></div>
+    <div class="ball"><img src="chii.jpg" alt=""></div>
+    <div class="line"></div>
+    <div class="ball"><img src="chh.jpg" alt=""></div>
+    <div class="line"></div>
+    <div class="ball"> <img src="chii2.jpg" alt=""></div>    
+    <div class="line"></div>
+    <div class="ball"><img src="chh1.jpg" alt=""></div>
+ </div>
+ <div class="text">
+  <h1>Testimonials</h1>
+  <div class="testmonias"> 
+ <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime molestiae modi animi minima unde fugiat quia debitis iusto optio, quas sit beatae at ipsam ratione distinctio non et tenetur sunt!</p>
+ <small>--Emmanuel--</small>
+ </div>
+ <div class="joy">
+  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem, ad!</p>
+  <small>--John Doe--</small>
+ </div>
+   <div class="testmonias">
+ <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime molestiae modi animi minima unde fugiat quia debitis iusto optio, quas sit beatae at ipsam ratione distinctio non et tenetur sunt!</p>
+ <small>--Emmanuel--</small>
+ </div>
+  <div class="joy">
+  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem, ad! Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores!</p>
+  <small>--John Doe--</small>
+ </div>
+   <div class="testmonias"> 
+ <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime molestiae modi animi minima unde fugiat quia debitis iusto optio, quas sit beatae at ipsam ratione distinctio non et tenetur sunt!</p>
+ <small>--Emmanuel--</small>
+ </div>
+</div>
+  <div class="contain">
+    <div class="line"></div>
+    <div class="ball"><img src="chh.jpg" alt=""></div>
+    <div class="line"><img src="" alt=""></div>
+    <div class="ball"> <img src="chii2.jpg" alt=""></div>    
+    <div class="line"></div>
+    <div class="ball"><img src="chii.jpg" alt=""></div>    
+    <div class="line"></div>
+    <div class="ball"><img src="chh.jpg" alt=""></div>
+ </div>
+ </div>  
+
+
+
+     <!-- board section -->
+<section class="board" id="chefs">
+    <h1>Master Chef's</h1>
+<div class="feel">
+    <div class="box">
+        <div class="portrait">
+            <img src="ch1.jpg" alt="">
+            <div class="fade">
+                <a class="link" href="#" aria-label="Chef profile on Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+                <a class="link" href="#" aria-label="Chef profile on X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+                <a class="link" href="#" aria-label="Chef profile on Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+            </div>
+        </div>
+        <p>Lorem ipsum dolor</p>
+    </div>
+    <div class="box">
+        <div class="portrait">
+            <img src="chh1.jpg" alt="">
+            <div class="fade">
+                <a class="link" href="#" aria-label="Chef profile on Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+                <a class="link" href="#" aria-label="Chef profile on X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+                <a class="link" href="#" aria-label="Chef profile on Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+            </div>
+        </div>
+        <p>Lorem ipsum dolor</p>
+    </div>
+    <div class="box">
+        <div class="portrait">
+            <img src="chii.jpg" alt="">
+            <div class="fade">
+                <a class="link" href="#" aria-label="Chef profile on Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+                <a class="link" href="#" aria-label="Chef profile on X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+                <a class="link" href="#" aria-label="Chef profile on Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+            </div>
+        </div>
+        <p>Lorem ipsum dolor</p>
+    </div>
+    <div class="box">
+        <div class="portrait">
+            <img src="chii2.jpg" alt="">
+            <div class="fade">
+                <a class="link" href="#" aria-label="Chef profile on Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+                <a class="link" href="#" aria-label="Chef profile on X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+                <a class="link" href="#" aria-label="Chef profile on Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+            </div>
+        </div>
+        <p>Lorem ipsum dolor</p>
+    </div>
+</div> 
+
+</section>
+
+<section id="contact">
+<div class="modal" id="enrollModal">
+  <div class="modal-content">
+    <button class="close">&times;</button>
+
+    <h2>Enroll Now</h2>
+
+    <form>
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email Address" required>
+      <input type="tel" placeholder="Phone Number" required>
+
+      <select required>
+        <option value="">Select Course</option>
+        <option>Culinary Arts</option>
+        <option>Pastry & Baking</option>
+        <option>Professional Chef Course</option>
+      </select>
+
+      <button type="submit">Submit Enrollment</button>
+    </form>
+  </div>
+</div>
+
+</section>
+ <!-- reservation popup -->
+<div class="modal booking-modal" id="bookingModal" aria-hidden="true">
+  <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="bookingTitle">
+    <button class="booking-close" type="button" id="bookingClose" aria-label="Close reservation">&times;</button>
+
+    <header class="booking-head">
+      <p class="booking-eyebrow" id="bookingEyebrow">Booking reservation</p>
+      <h2 id="bookingTitle">French Classical Sauces</h2>
+    </header>
+
+    <ol class="booking-steps" aria-label="Checkout progress">
+      <li class="booking-step is-active" data-step-indicator="1" aria-current="step">
+        <span class="booking-step__n">1</span><span class="booking-step__t">Stations</span>
+      </li>
+      <li class="booking-step" data-step-indicator="2">
+        <span class="booking-step__n">2</span><span class="booking-step__t">Guest Details</span>
+      </li>
+      <li class="booking-step" data-step-indicator="3">
+        <span class="booking-step__n">3</span><span class="booking-step__t">Atelier Add-ons</span>
+      </li>
+    </ol>
+
+    <form class="booking-form" id="bookingForm" novalidate>
+      <div class="booking-body">
+
+        <!-- step 1: stations -->
+        <section class="booking-step-panel is-active" data-step-panel="1" aria-label="Stations">
+          <dl class="session-card">
+            <div class="session-row">
+              <dt><i class="fa-regular fa-calendar" aria-hidden="true"></i>Date</dt>
+              <dd id="sessionDate">Monday, Nov 16, 2026</dd>
+            </div>
+            <div class="session-row">
+              <dt><i class="fa-regular fa-clock" aria-hidden="true"></i>Time</dt>
+              <dd id="sessionTime">6:00 PM – 9:00 PM</dd>
+            </div>
+            <div class="session-row">
+              <dt><i class="fa-regular fa-user" aria-hidden="true"></i>Instructor</dt>
+              <dd id="sessionChef">Chef Salvatore Marchetti</dd>
+            </div>
+            <div class="session-row">
+              <dt><i class="fa-solid fa-fire-burner" aria-hidden="true"></i>Workstation</dt>
+              <dd id="sessionStation">Atelier 02 — Copper Range</dd>
+            </div>
+          </dl>
+
+          <div class="booking-block">
+            <div class="booking-block__head">
+              <span class="booking-label" id="stationLabel">Stations</span>
+              <span class="booking-hint">$185 per station</span>
+            </div>
+            <div class="station-picker" role="radiogroup" aria-labelledby="stationLabel">
+              <label class="station-option">
+                <input type="radio" name="stations" value="1" checked>
+                <span class="station-option__box">
+                  <span class="station-option__n">1</span><span class="station-option__sub">station</span>
+                </span>
+              </label>
+              <label class="station-option">
+                <input type="radio" name="stations" value="2">
+                <span class="station-option__box">
+                  <span class="station-option__n">2</span><span class="station-option__sub">stations</span>
+                </span>
+              </label>
+              <label class="station-option">
+                <input type="radio" name="stations" value="3">
+                <span class="station-option__box">
+                  <span class="station-option__n">3</span><span class="station-option__sub">stations</span>
+                </span>
+              </label>
+              <label class="station-option">
+                <input type="radio" name="stations" value="4">
+                <span class="station-option__box">
+                  <span class="station-option__n">4</span><span class="station-option__sub">stations</span>
+                </span>
+              </label>
+            </div>
+            <p class="booking-note">One station per guest. Range, tools and mise en place are set before the session begins.</p>
+          </div>
+        </section>
+
+        <!-- step 2: guest details -->
+        <section class="booking-step-panel" data-step-panel="2" aria-label="Guest details" hidden>
+          <div class="booking-form-grid">
+            <div class="booking-field booking-field--full">
+              <label for="guestName">Guest name</label>
+              <input id="guestName" name="guestName" type="text" placeholder="Full name" autocomplete="name" required>
+              <p class="booking-error" data-error-for="guestName" aria-live="polite"></p>
+            </div>
+            <div class="booking-field">
+              <label for="guestEmail">Email</label>
+              <input id="guestEmail" name="guestEmail" type="email" placeholder="student@example.com" autocomplete="email" required>
+              <p class="booking-error" data-error-for="guestEmail" aria-live="polite"></p>
+            </div>
+            <div class="booking-field">
+              <label for="guestPhone">Phone</label>
+              <input id="guestPhone" name="guestPhone" type="tel" placeholder="+1 555 0134" autocomplete="tel" required>
+              <p class="booking-error" data-error-for="guestPhone" aria-live="polite"></p>
+            </div>
+            <div class="booking-field booking-field--full">
+              <label for="guestNotes">Seating notes <span class="booking-optional">optional</span></label>
+              <textarea id="guestNotes" name="guestNotes" rows="2" placeholder="Allergies, a partner joining, left-handed station"></textarea>
+            </div>
+          </div>
+          <p class="booking-note">Cancellations are accepted up to 24 hours before the session begins.</p>
+        </section>
+
+        <!-- step 3: atelier add-ons -->
+        <section class="booking-step-panel" data-step-panel="3" aria-label="Atelier add-ons" hidden>
+          <div class="booking-block">
+            <div class="booking-block__head">
+              <span class="booking-label">Atelier add-ons</span>
+              <span class="booking-hint">Optional</span>
+            </div>
+            <div class="addon-list">
+              <label class="addon">
+                <input type="checkbox" name="addon" value="tool-roll" data-price="25" data-label="Tool Roll &amp; Knife Kit">
+                <span class="addon__text">
+                  <span class="addon__name">Tool Roll &amp; Knife Kit</span>
+                  <span class="addon__desc">Sanitised roll, paring knife and steel reserved for your station.</span>
+                </span>
+                <span class="addon__price">$25</span>
+              </label>
+              <label class="addon">
+                <input type="checkbox" name="addon" value="pairing" data-price="45" data-label="Sommelier Pairing">
+                <span class="addon__text">
+                  <span class="addon__name">Sommelier Pairing</span>
+                  <span class="addon__desc">Three poured pairings matched to each plate by the house sommelier.</span>
+                </span>
+                <span class="addon__price">$45</span>
+              </label>
+              <label class="addon">
+                <input type="checkbox" name="addon" value="dossier" data-price="18" data-label="Printed Recipe Dossier">
+                <span class="addon__text">
+                  <span class="addon__name">Printed Recipe Dossier</span>
+                  <span class="addon__desc">Bound method sheets and weight charts from the session.</span>
+                </span>
+                <span class="addon__price">$18</span>
+              </label>
+            </div>
+            <p class="booking-note">Add-ons are billed once per reservation, not per station.</p>
+          </div>
+        </section>
+
+        <!-- confirmation -->
+        <section class="booking-step-panel booking-done" data-step-panel="done" aria-label="Reservation confirmed" hidden>
+          <span class="booking-done__mark" aria-hidden="true"><i class="fa-solid fa-check"></i></span>
+          <h3>Reservation held</h3>
+          <p id="doneCopy">1 station held for guest at Atelier 02 — Copper Range.</p>
+          <dl class="booking-done__meta">
+            <div>
+              <dt>Reference</dt>
+              <dd id="doneRef">ATL-0000</dd>
+            </div>
+            <div>
+              <dt>Session</dt>
+              <dd>
+                <span id="doneDate">Monday, Nov 16, 2026</span>
+                <span id="doneTime">6:00 PM – 9:00 PM</span>
+              </dd>
+            </div>
+            <div>
+              <dt>Total</dt>
+              <dd id="doneTotal">$185</dd>
+            </div>
+          </dl>
+          <p class="booking-note">Station numbers and arrival time have been sent by email.</p>
+        </section>
+
+      </div>
+
+      <footer class="booking-foot">
+        <div class="booking-summary">
+          <div class="booking-summary__row">
+            <span id="summaryStations">$185 × 1 station</span>
+            <span id="summaryTuition">$185</span>
+          </div>
+          <div class="booking-summary__row" id="summaryAddonsRow" hidden>
+            <span>Atelier add-ons</span>
+            <span id="summaryAddons">$0</span>
+          </div>
+          <div class="booking-summary__total">
+            <span>Total due</span>
+            <strong id="summaryTotal">$185</strong>
+          </div>
+        </div>
+        <div class="booking-actions">
+          <button class="booking-back" type="button" id="bookingBack" hidden>Back</button>
+          <button class="booking-btn" type="submit" id="bookingNext">Continue</button>
+        </div>
+      </footer>
+    </form>
+  </div>
+</div>
+
+ <!-- account access popup: sign in (create account) / log in / reset -->
+ <div class="modal auth-modal" id="authModal" aria-hidden="true">
+   <div class="modal-content auth-card" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+     <button class="auth-close" type="button" id="authClose" aria-label="Close account form">&times;</button>
+
+     <aside class="auth-aside">
+       <div class="auth-aside__brand">
+         <span class="auth-aside__mark" aria-hidden="true">
+           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+             <path d="M6 9.2 4.8 6.7 8 4.5l2.1 1.2h3.8L16 4.5l3.2 2.2L18 9.2v5.2a1.6 1.6 0 0 1-1.6 1.6H7.6A1.6 1.6 0 0 1 6 14.4z"/>
+             <path d="M8.3 16v2.2h7.4V16M6 10.5h12"/>
+           </svg>
+         </span>
+         <span class="auth-aside__eyebrow">Atelier account</span>
+       </div>
+
+       <p class="auth-aside__lede">One account for every station you hold.</p>
+
+       <ul class="auth-aside__list">
+         <li>
+           <i class="fa-regular fa-calendar-check" aria-hidden="true"></i>
+           <span>Hold stations across any masterclass</span>
+         </li>
+         <li>
+           <i class="fa-regular fa-book-open" aria-hidden="true"></i>
+           <span>Keep dossiers and method sheets in one place</span>
+         </li>
+         <li>
+           <i class="fa-regular fa-clock" aria-hidden="true"></i>
+           <span>Track session hours toward certification</span>
+         </li>
+       </ul>
+
+       <p class="auth-aside__foot">Enrolments are checked against the atelier register before a station is confirmed.</p>
+     </aside>
+
+     <div class="auth-main">
+       <div class="auth-switch" role="tablist" aria-label="Account access">
+         <button class="auth-tab" type="button" role="tab" id="authTabSignup" aria-selected="true" aria-controls="authPanelSignup" data-auth-mode="signup">Create account</button>
+         <button class="auth-tab" type="button" role="tab" id="authTabLogin" aria-selected="false" aria-controls="authPanelLogin" tabindex="-1" data-auth-mode="login">Log in</button>
+       </div>
+
+       <!-- sign in: create an account -->
+       <section class="auth-panel is-active" id="authPanelSignup" role="tabpanel" aria-labelledby="authTabSignup" data-auth-panel="signup">
+         <h2 class="auth-title" id="authTitle">Create your account</h2>
+         <p class="auth-sub">Takes a minute. The atelier holds your station from the moment you confirm.</p>
+
+         <form class="auth-form" id="authSignupForm" novalidate>
+           <div class="auth-field">
+             <label for="suName">Full name</label>
+             <input id="suName" name="name" type="text" autocomplete="name" placeholder="Amara Obi" required>
+             <p class="auth-error" data-error-for="suName" aria-live="polite"></p>
+           </div>
+
+           <div class="auth-field">
+             <label for="suEmail">Email</label>
+             <input id="suEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+             <p class="auth-error" data-error-for="suEmail" aria-live="polite"></p>
+           </div>
+
+           <div class="auth-field">
+             <label for="suPassword">Password</label>
+             <div class="auth-control">
+               <input id="suPassword" name="password" type="password" autocomplete="new-password" placeholder="At least 8 characters" aria-describedby="suStrength" required>
+               <button class="auth-eye" type="button" data-password-toggle="suPassword" aria-label="Show password" aria-pressed="false">
+                 <i class="fa-regular fa-eye" aria-hidden="true"></i>
+               </button>
+             </div>
+             <div class="auth-strength" id="suStrength" data-strength="empty" aria-live="polite">
+               <span class="auth-strength__bars" aria-hidden="true"><i></i><i></i><i></i></span>
+               <span class="auth-strength__label" id="suStrengthLabel">8 characters or more</span>
+             </div>
+             <p class="auth-error" data-error-for="suPassword" aria-live="polite"></p>
+           </div>
+
+           <label class="auth-check">
+             <input type="checkbox" id="suSyllabus" name="syllabus" checked>
+             <span>Send me the seasonal syllabus</span>
+           </label>
+
+           <button class="auth-submit" type="submit">
+             Create account <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+           </button>
+
+           <p class="auth-alt">Already enrolled? <button class="auth-link" type="button" data-auth-mode="login">Log in</button></p>
+         </form>
+       </section>
+
+       <!-- log in: existing students -->
+       <section class="auth-panel" id="authPanelLogin" role="tabpanel" aria-labelledby="authTabLogin" data-auth-panel="login" hidden>
+         <h2 class="auth-title">Welcome back</h2>
+         <p class="auth-sub">Open your portal to check booked stations, dossiers and session hours.</p>
+
+         <form class="auth-form" id="authLoginForm" novalidate>
+           <div class="auth-field">
+             <label for="liEmail">Email</label>
+             <input id="liEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+             <p class="auth-error" data-error-for="liEmail" aria-live="polite"></p>
+           </div>
+
+           <div class="auth-field">
+             <label for="liPassword">Password</label>
+             <div class="auth-control">
+               <input id="liPassword" name="password" type="password" autocomplete="current-password" placeholder="Your password" required>
+               <button class="auth-eye" type="button" data-password-toggle="liPassword" aria-label="Show password" aria-pressed="false">
+                 <i class="fa-regular fa-eye" aria-hidden="true"></i>
+               </button>
+             </div>
+             <p class="auth-error" data-error-for="liPassword" aria-live="polite"></p>
+           </div>
+
+           <div class="auth-row">
+             <label class="auth-check">
+               <input type="checkbox" id="liRemember" name="remember" checked>
+               <span>Keep me signed in</span>
+             </label>
+             <button class="auth-link" type="button" data-auth-mode="reset">Forgot password?</button>
+           </div>
+
+           <button class="auth-submit" type="submit">
+             Log in <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+           </button>
+
+           <p class="auth-alt">New to the atelier? <button class="auth-link" type="button" data-auth-mode="signup">Create an account</button></p>
+         </form>
+       </section>
+
+       <!-- forgot password -->
+       <section class="auth-panel" id="authPanelReset" role="tabpanel" aria-labelledby="authTabLogin" data-auth-panel="reset" hidden>
+         <h2 class="auth-title">Reset your password</h2>
+         <p class="auth-sub">Enter the email on your enrolment record and we will send a reset link.</p>
+
+         <form class="auth-form" id="authResetForm" novalidate>
+           <div class="auth-field">
+             <label for="rsEmail">Email</label>
+             <input id="rsEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+             <p class="auth-error" data-error-for="rsEmail" aria-live="polite"></p>
+           </div>
+
+           <button class="auth-submit" type="submit">
+             Send reset link <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+           </button>
+
+           <p class="auth-alt"><button class="auth-link" type="button" data-auth-mode="login">Back to log in</button></p>
+         </form>
+       </section>
+
+       <!-- receipt -->
+       <section class="auth-panel auth-done" data-auth-panel="done" aria-label="Account update" hidden>
+         <span class="auth-done__mark" aria-hidden="true"><i class="fa-solid fa-check"></i></span>
+         <h2 class="auth-done__title" id="authDoneTitle">Account created</h2>
+         <p class="auth-done__copy" id="authDoneCopy">Check your inbox for the verification link.</p>
+         <button class="auth-submit" type="button" id="authDoneClose">Continue</button>
+       </section>
+     </div>
+   </div>
+ </div>
+
+ <!-- partners -->
+ <section id="partners">
+    <div class="partners">
+        <h2>Partners with</h2>
+        <marquee behavior="smooth" direction="left to right">
+           <div class="do">
+            <div class="part"></div>
+            <div class="part"></div>
+            <div class="part"></div>
+            <div class="part"></div>
+            </div>
+        </marquee>
+    </div>
+ </section>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <section class="brand-block">
+      <div class="brand-row">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 9.2 4.8 6.7 8 4.5l2.1 1.2h3.8L16 4.5l3.2 2.2L18 9.2v5.2a1.6 1.6 0 0 1-1.6 1.6H7.6A1.6 1.6 0 0 1 6 14.4z"/>
+            <path d="M8.3 16v2.2h7.4V16M6 10.5h12"/>
+          </svg>
+        </span>
+        <span class="brand-name">Lorem, ipsum dolor.</span>
+      </div>
+      <p class="brand-copy">Founded to preserve the exacting standards of classical European gastronomy through uncompromising, 100% hands-on atelier mentorship.</p>
+      <div class="contact">
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Incidunt, quia ad.<br>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita, sit.
+      </div>
+    </section>
+
+    <nav class="footer-col" aria-label="Curriculum">
+      <h2>CURRICULUM</h2>
+      <div class="footer-links">
+        <a href="#">All Masterclasses</a>
+        <a href="#">French Classical Sauces</a>
+        <a href="#">Artisan Pastry &amp; Lamination</a>
+        <a href="#">Knife Craft &amp; Butchery</a>
+      </div>
+    </nav>
+
+    <nav class="footer-col" aria-label="Faculty and school">
+      <h2>FACULTY &amp; SCHOOL</h2>
+      <div class="footer-links">
+        <a href="#">Master Chef Faculty</a>
+        <a href="#">Atelier Workstations</a>
+        <a href="#">Student Portal &amp; Bookings</a>
+        <a class="muted" href="#">Private Brigade Hire</a>
+      </div>
+    </nav>
+
+    <section class="footer-col newsletter">
+      <h2>SEASONAL SYLLABUS</h2>
+      <p class="newsletter-copy">Receive the Spring 2027 curriculum calendar and guest master announcements 48 hours prior to public release.</p>
+      <form class="subscribe" onsubmit="event.preventDefault(); this.querySelector('button').textContent='✓';">
+        <input type="email" placeholder="student@example.com" aria-label="Email address" required>
+        <button type="submit" aria-label="Subscribe">→</button>
+      </form>
+      <p class="privacy">No promotional spam. Zero tracking cookies.</p>
+    </section>
+  </div>
+
+  <div class="footer-bottom">
+    <div>© 2026 Innsane_Tech. All rights reserved.</div>
+    <div class="certifications">
+      <span>Accredited Culinary Facility</span>
+      <span>Individual Station Protocol</span>
+      <span>HACCP Gold Certified</span>
+    </div>
+  </div>
+</footer>
+  </main>
+
+<script>
+const buttons=[...document.querySelectorAll('#cuisine .chip')];
+buttons.forEach(btn=>btn.addEventListener('click',()=>{buttons.forEach(item=>{let on=item===btn;item.classList.toggle('active',on);item.setAttribute('aria-pressed',String(on))});update()}));
+document.querySelectorAll('#search,#skill,#format').forEach(el=>{el.addEventListener('input',update);el.addEventListener('change',update)});
+function update(){let cuisine=document.querySelector('#cuisine .active').textContent.trim(),q=document.querySelector('#search').value.trim(),skill=document.querySelector('#skill').value,format=document.querySelector('#format').value,parts=[];if(q)parts.push('Search: “'+q+'”');if(cuisine!=='All')parts.push(cuisine);if(skill!=='All')parts.push(skill);if(format!=='All')parts.push(format);document.querySelector('#feedback').textContent=parts.length?'Selected filters — '+parts.join(' · '):''}
+</script>
+
+<script src="booking.js"></script>
+<script src="auth.js"></script>
+<script src="nav.js"></script>
+
+</body>
+</html>
